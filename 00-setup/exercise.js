@@ -14,11 +14,11 @@ export function getStudent() {
     name: "REPLACE ME",
 
     // TODO: replace with your student ID. Keep the quotes — it stays a string.
-    studentId: "REPLACE ME",
+    studentId: "Karim Hazim",
 
     // TODO: replace with your GitHub username. Not your email, not the repo
     // name — the username that appears in your repo's URL:
     // https://github.com/<username>/<repo>
-    githubUsername: "REPLACE ME",
+    githubUsername: "karimhazimmo-oss",
   };
 }
